@@ -4,7 +4,7 @@
 
 | Hàm | Đầu vào (kiểu dữ liệu) | Trả về khi hợp lệ | Trả về trong các bẫy |
 |---|---|---|---|
-| `format_money` | amount (int) | Chuỗi tiền đã đc format, có dấu chấm ngăn cách mỗi nhóm 3 chữ số | Số dưới 1000 giữ nguyên thì giữ nguyên, số có nhóm 0 ở đầu bỏ 0; số âm có dấu thì số rất lớn vẫn định dạng đúng format đc; |
+| `format_money` | amount (int) | Chuỗi tiền đã đc format, có dấu chấm ngăn cách mỗi nhóm 3 chữ số | Số dưới 1000 giữ nguyên thì giữ nguyên, số có nhóm 0 ở đầu bỏ 0; số âm, số rất lớn vẫn định dạng đúng format đc; |
 | `receipt_line` | name (str); amount (int) | Biên lai có tên người nhận và số tiền đã định dạng.| Tên thừa khoảng trắng được chuẩn hóa, tên chỉ có dấu cách hoặc rỗng thì gán bằng "Không rõ người nhận"  |
 
 ## 2. Ba câu hỏi kiểm tra cho format_money
