@@ -43,6 +43,6 @@ Lấy 1 vd 1 số có 7 chữ số, mỗi lần chia 1000 để lấy ra 3 số 
 
 ## 6. Độ phức tạp
 
-Độ phức tạp thời gian theo d là O(d), vì lấy ví dụ như trên biến 1005000 thành 1.005.000 Hàm gọi 3 lần, chia số tiền thành các nhóm 3 chữ số: 1 | 005 | 000, số chữ số càng nhiều thì số lần xử lý càng nhiều, d tăng lên 10 thì số lần gọi cũng tăng thêm 4, nên hiểu là d tăng thì độ khó tỉ lệ thuận theo
-Độ phức tạp thời gian theo n là O(log n), lấy vd 12334343, log(12334343) xấp xỉ 7.09 + 1 = xấp xỉ 8 đi đúng bằng d, nên nếu tính theo n thì độ phức tạp sẽ là log n
-Hai cách ghi đều đúng vì như đã làm ở trên số, nếu n >= 1, d = floor(log(n)) + 1, còn nếu n âm thì sẽ lấy giá trị tuyệt đối rồi cũng có thể áp dụng tương tự
+- Độ phức tạp thời gian theo d là O(d), vì lấy ví dụ như trên biến 1005000 thành 1.005.000 Hàm gọi 3 lần, chia số tiền thành các nhóm 3 chữ số: 1 | 005 | 000, số chữ số càng nhiều thì số lần xử lý càng nhiều, d tăng lên 10 thì số lần gọi cũng tăng thêm 4, nên hiểu là d tăng thì độ khó tỉ lệ thuận theo
+- Độ phức tạp thời gian theo n là O(log n), lấy vd 12334343, log(12334343) xấp xỉ 7.09 + 1 = xấp xỉ 8 đi đúng bằng d, nên nếu tính theo n thì độ phức tạp sẽ là log n
+- Hai cách ghi đều đúng vì như đã làm ở trên số, nếu n >= 1, d = floor(log(n)) + 1, còn nếu n âm thì sẽ lấy giá trị tuyệt đối rồi cũng có thể áp dụng tương tự
